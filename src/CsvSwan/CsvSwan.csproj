@@ -12,6 +12,8 @@
     <RepositoryType>git</RepositoryType>
     <Version>1.0.5</Version>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)/..'))=Dev:/CsvSwan</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>
 
   <ItemGroup>
